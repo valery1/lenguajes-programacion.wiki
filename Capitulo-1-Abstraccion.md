@@ -1,5 +1,13 @@
+#Abstraccion
+##Primer problema de abstracción.
 
-** La orientación a objetos** :+1: 
+Se desea hacer una aplicacion que ayude a calcular el imc dados el peso y la altura 
+el imc es indice de masa corporal y sirve para determinar el indice de grasa en las personas 
+se calcula con 
+imc=peso/(altura*altura);
+
+
+##** La orientación a objetos** :+1: 
 JAVA:Lenguaje expresivo ,por que nos dice mucho con poco.
 .Abtracción :trata de delimitar el problema en lo necesario para resolverlo UNICAMENTE
 
