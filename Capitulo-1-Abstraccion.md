@@ -1,4 +1,4 @@
-#Abstraccion
+* * #Abstraccion
 ##Primer problema de abstracción.
 
 Se desea hacer una aplicacion que ayude a calcular el imc dados el peso y la altura 
@@ -18,6 +18,11 @@ atributo--------------------------objeto
 comportamiento -------------------objeto
 
 2.Establecer el tipo de relación entre los objetos
+tres tipos de relaciones
+
+débil :es por métodos
+mediana: es por agregación y composición  
+fuerte: por herencia
 
 3.Implementar la lógica.
 
