@@ -9,3 +9,6 @@ Float                                float
 Char                                 char
 Long                                 long
 Double                               double
+
+INTEGRALES                 FLOTANTES
+byte
