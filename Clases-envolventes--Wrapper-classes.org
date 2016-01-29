@@ -1,11 +1,11 @@
-*CLASES ENVOLVENTES -WRAPPER CLASSES.### 
-*## Objetivo:*//
-*a)transformar un primitivo a un objeto.
-*b)transformar un string que parece un numero a un numero verdadero.
+CLASES ENVOLVENTES -WRAPPER CLASSES.
+ Objetivo:
+a)transformar un primitivo a un objeto.
+b)transformar un string que parece un numero a un numero verdadero.
 
-*clase Wrapper                primitivo envuelve a:
-*Interger                             int
-*Float                                float
-*Char                                 char
-*Long                                 long
-*Double                               double
+clase Wrapper                primitivo envuelve a:
+Interger                             int
+Float                                float
+Char                                 char
+Long                                 long
+Double                               double
