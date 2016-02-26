@@ -24,5 +24,6 @@ nace
 4...................................pausa
 5..............................................muerte.
 
+nota; clase 25 de febrero de 2016
 
-
+una clase interna anonima se agrega donde se requiere una referencia dentro de un constructor o un metodo.
